@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body{ 
+    font-family: "Poppins", sans-serif; 
+}
+
+.container{
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.header {
+    background-image: linear-gradient(
+      rgba(0,0,0,0.7),
+      rgba(0,0,0,0.7)),
+      url(imagenes/fondo4.jpeg);
+      background-position: center bottom;
+      background-repeat: no-repeat;
+      background-size: cover;
+      min-height: 150vh; /* Ajuste de la altura mínima */
+      width: 100%; /* Asegura que cubra el ancho completo del contenedor */
+      display: flex;
+      align-items: center;
+      text-align: center; /* Centra el texto */
+      padding: 20px; /* Añade padding para un mejor aspecto */
+      box-sizing: border-box; /* Incluye padding y borde en el tamaño total del elemento */
+}
+
+.nosotros {
+    padding: 0; /* Elimina el padding */
+    margin: 20px 0; /* Centra horizontalmente */
+    background-color: #E1E2E6; /* Color más oscuro */
+    width: 70%; /* Ancho del contenedor */
+    position: fixed; /* Fija el contenedor en la parte superior */
+    top: 0; /* Asegura que el contenedor esté en la parte superior de la pantalla */
+    left: 50%; /* Coloca el contenedor en el centro de la pantalla */
+    transform: translateX(-50%); /* Ajusta para que el contenedor esté centrado */
+    text-align: center; /* Centra el texto dentro del contenedor */
+}
+
+.nosotros-content {
+    text-align: center;
+}
+
+.nosotros-content h1 {
+    font-size: 25px;
+    line-height: 50px;
+    text-transform: uppercase;
+    width: 70%; /* Asegura que el h1 tenga el mismo ancho que el contenedor */
+    padding: 0; /* Elimina el padding */
+    margin: 0 auto 15px auto; /* Asegura que el h1 esté centrado y tenga un margen inferior */
+    text-align: center;
+}
+
+.nos{
+    padding: 5px 0;
+    background-color: #F5F5DC;
+    position: relative;
+    width: 80%;
+    margin: 300px auto 0 auto; /* Asegura que el contenedor esté centrado */
+    word-spacing: -2px; /* Disminuye el espaciado entre palabras */
+    text-align: center; /* Centra el contenido del párrafo */
+}
+    
+.nos-content {
+    text-align: center;
+}
+
+.nos h2 {
+    font-size: 24px;
+    line-height: 70px;
+    color: #323337;
+    text-transform: uppercase;
+    padding: 0 10%; 
+    margin-bottom: 10px; /* Ajusta el margen inferior para reducir el espacio */
+}
+
+@media (max-width: 767px) {
+    .nos h2 {
+        line-height: 40px; /* Ajusta este valor según sea necesario */
+    }
+}
+
+.txt-p, .txt-p2, .txt-p3 {
+    font-size: 15px;
+    color: #000000;
+    padding: 0 10%;
+    margin-bottom: 10px; /* Reduce el margen inferior para reducir el espacio */
+    text-align: justify; 
+}
+
+.responsive-img {
+    display: block; /* Asegura que la imagen se trate como un bloque */
+    margin: 0 auto; /* Centra la imagen horizontalmente */
+    max-width: 100%; /* Asegura que la imagen no exceda el ancho del contenedor */
+    height: auto; /* Mantiene la proporción de la imagen */
+    margin-top: 10px; /* Ajusta el margen superior si es necesario */
+}
+    
+@media (max-width: 991px) {
+    .responsive-img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+}
+
+
